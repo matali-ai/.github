@@ -16,4 +16,4 @@ Founder and developer: [Mahesh Muppasani](https://maheshlabs.com).
 
 **Follow Matali:** [LinkedIn](https://www.linkedin.com/company/matali-ai) · [YouTube](https://www.youtube.com/@matali-ai) · [Instagram](https://www.instagram.com/matali.ai) · [Facebook](https://www.facebook.com/matali.ai.official) · [Dev.to](https://dev.to/matali-ai) · [Medium](https://medium.com/matali-ai)
 
-<sub>Matali drives. You stay in command.</sub>
+<sub>Matali does the work. You stay in command.</sub>
