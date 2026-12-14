@@ -4,7 +4,7 @@
   <img alt="Matali: your autonomous personal AI assistant, by voice or chat." src="assets/banner-night.png" width="100%">
 </picture>
 
-Matali (muh-TAH-lee) is an autonomous personal AI assistant. It works across your email, calendar, files and apps, by voice or chat, and asks before it acts.
+Matali is an autonomous personal AI assistant that works on your behalf while you stay in command.
 
 - **One assistant that finishes tasks** across your apps, your files and a computer of its own.
 - **You stay in charge.** You decide, tool by tool, what it may do without asking. Everything else waits for your yes.
