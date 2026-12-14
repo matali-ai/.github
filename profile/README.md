@@ -12,7 +12,7 @@ Matali is an autonomous personal AI assistant that works on your behalf while yo
 
 **See what you can achieve with Matali: [matali-ai/matali](https://github.com/matali-ai/matali)**
 
-Matali is designed and built by [Mahesh Muppasani](https://maheshlabs.com).
+Founder and developer: [Mahesh Muppasani](https://maheshlabs.com).
 
 **Follow Matali:** [LinkedIn](https://www.linkedin.com/company/matali-ai) · [YouTube](https://www.youtube.com/@matali-ai) · [Instagram](https://www.instagram.com/matali.ai) · [Facebook](https://www.facebook.com/matali.ai.official) · [Dev.to](https://dev.to/matali-ai) · [Medium](https://medium.com/matali-ai)
 
