@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-parchment.png">
-  <img alt="Matali: your autonomous personal AI assistant, by voice or chat." src="assets/banner-parchment.png" width="100%">
+  <img alt="Matali: your voice-first AI assistant" src="assets/banner-parchment.png" width="100%">
 </picture>
 
-Matali is an autonomous personal AI assistant that works on your behalf while you stay in command.
+Matali is a voice-first AI assistant. It does the work. You stay in command.
 
-- **One assistant that finishes tasks** across your apps, your files and a computer of its own.
+- **One personal assistant that finishes tasks** across your apps, your files and a computer of its own.
 - **You stay in charge.** You decide, tool by tool, what it may do without asking. Everything else waits for your yes.
 - **It runs on your own machine**, it remembers what you tell it, and your voice never leaves the computer.
 
